@@ -1,0 +1,38 @@
+.app-shell{
+  font-family: 'Poppins', sans-serif;
+  background: #0f2b13;
+  min-height: 100vh;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+}
+.app-header{
+  padding:10px 16px;
+  background: linear-gradient(180deg,#214d27,#16361b);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.brand{display:flex;align-items:center;gap:8px}
+.brand-logo{width:28px;height:28px}
+.brand-title{font-weight:700}
+.app-main{flex:1;display:flex;align-items:center;justify-content:center;padding:12px}
+.phone-frame{
+  width:100%;max-width:420px;min-height:72vh;border-radius:24px;overflow:hidden;position:relative;
+  background: radial-gradient(120% 100% at 50% 0%, #2b6a35 0%, #1b3f22 60%);
+}
+
+.app-bottom{
+  display:flex;justify-content:space-around;align-items:center;padding:10px 16px;gap:16px;
+  background: linear-gradient(180deg,#16361b,#0e2413);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.nav-btn{
+  width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:#264e2c;color:#fff;text-decoration:none;font-size:24px;border:2px solid #2f6b38;
+}
+.nav-btn.active{background:#2f6b38;border-color:#7de47b}
+
+/* Desktop enhancements: center with side panel */
+@media (min-width: 992px){
+  .app-main{padding:24px}
+  .phone-frame{min-height:78vh;box-shadow:0 10px 30px rgba(0,0,0,0.35)}
+}
